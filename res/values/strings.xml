@@ -97,9 +97,5 @@
     <string name="statusbar_colored_icons_summary">Use original app accent colors for Status Bar notification icons</string>
 
     <!-- Taskbar Settings -->
-    <string name="task_bar_title">🧩 Hsin Home Taskbar Settings</string>
-    <string name="task_bar_enable_title">Enable Hsin Home Taskbar</string>
-    <string name="task_bar_enable_summary">Quickly open and switch apps from anywhere</string>
-    <string name="task_bar_navbar_hint_title">Show Gesture bar</string>
 
 </resources>

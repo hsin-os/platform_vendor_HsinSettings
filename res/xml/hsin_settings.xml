@@ -35,12 +35,6 @@
             android:title="@string/smart_pixels_title" 
             android:fragment="com.hsin.exsettings.fragments.SmartPixels" />
 
-        <!-- Hsin Home Taskbar -->
-        <Preference
-            android:key="hsin_taskbar"
-            android:title="@string/task_bar_title"
-            android:fragment="com.hsin.exsettings.fragments.TaskbarSettings" />
-
         <!-- Device Part -->
         <Preference
             android:key="device_part"

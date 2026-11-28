@@ -94,9 +94,5 @@
     <string name="statusbar_colored_icons_summary">让状态栏通知图标使用应用原本的彩色样式（仅对新显示图标生效哦）</string>
 
     <!-- Taskbar Settings -->
-    <string name="task_bar_title">🧩 Hsin Home 任务栏设置</string>
-    <string name="task_bar_enable_title">启用 Hsin Home 任务栏</string>
-    <string name="task_bar_enable_summary">在任何地方随时打开和切换应用</string>
-    <string name="task_bar_navbar_hint_title">显示小白条</string>
 
 </resources>
